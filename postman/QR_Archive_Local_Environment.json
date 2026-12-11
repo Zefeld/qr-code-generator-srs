@@ -1,0 +1,25 @@
+{
+  "id": "e69a9b5b-8780-4ded-a53b-e77ec7ca0069",
+  "name": "QR Archive — Local Mock",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:3010",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "entry_id",
+      "value": "101",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "profile_id",
+      "value": "1",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
